@@ -6,7 +6,7 @@ import Contact from './src/contact'
 import Education from './src/education'
 import Project from './src/project'
 import Services from './src/services'
-import Layout from './components/Layout'
+import Layout from './components/layout'
 
 const MainRouter = () => {
 return (
